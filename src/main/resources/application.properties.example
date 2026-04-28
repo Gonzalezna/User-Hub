@@ -1,0 +1,39 @@
+# ============================================================
+#  UserHub — application.properties.example
+#  Copiá este archivo como application.properties y completá
+#  los valores con tus credenciales reales.
+#  NUNCA subas application.properties al repositorio.
+# ============================================================
+
+# --- DataSource (Supabase PostgreSQL) ---
+spring.datasource.url=jdbc:postgresql://<HOST>:<PORT>/postgres?sslmode=require
+spring.datasource.username=<DB_USERNAME>
+spring.datasource.password=<DB_PASSWORD>
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# --- JPA / Hibernate ---
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.open-in-view=false
+
+# --- Servidor ---
+server.port=8080
+
+# --- Thymeleaf ---
+spring.thymeleaf.cache=false
+spring.thymeleaf.encoding=UTF-8
+spring.thymeleaf.mode=HTML
+
+# --- Sesion HTTP ---
+server.servlet.session.timeout=30m
+
+# --- Swagger / OpenAPI ---
+springdoc.api-docs.path=/v3/api-docs
+springdoc.swagger-ui.path=/swagger-ui.html
+springdoc.swagger-ui.try-it-out-enabled=true
+
+# --- Logging ---
+logging.level.com.dev.userhub=DEBUG
+logging.level.org.springframework.security=INFO
